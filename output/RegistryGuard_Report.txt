@@ -1,0 +1,27 @@
+========================================
+   REGISTRYGUARD - SECURITY REPORT
+========================================
+Generated on: 2026-01-22 18:08:53.539233
+
+[+] Baseline snapshot: FOUND
+
+--- Change Detection Summary ---
+
+=== Scan at 2026-01-22 18:04:18.520675 ===
+[ADDED] HKCU_Run -> MalwareLoader = C:\Temp\evil.exe
+[MODIFIED] Policies -> DisableTaskManager: 0 → 1
+
+--- Malware Behavior Analysis Summary ---
+
+=== Malware Analysis at 2026-01-22 18:05:56.351298 ===
+[HIGH] Suspicious persistence entry detected
+[MEDIUM] Task Manager disabling detected
+
+--- Conclusion ---
+The system successfully monitored registry changes, detected suspicious behaviors, and generated alerts. Continuous monitoring is recommended.
+
+--- Future Scope ---
+- Real Windows registry integration
+- Real-time monitoring
+- Email / SIEM alerting
+- GUI dashboard

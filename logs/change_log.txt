@@ -1,0 +1,4 @@
+
+=== Scan at 2026-01-22 18:04:18.520675 ===
+[ADDED] HKCU_Run -> MalwareLoader = C:\Temp\evil.exe
+[MODIFIED] Policies -> DisableTaskManager: 0 → 1
